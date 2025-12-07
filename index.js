@@ -11,7 +11,7 @@ import nodemailer from "nodemailer";
 import categoryRouter from './route/categoryroute.js';
 import productRouter from './route/productroute.js';
 import cartRouter from './route/cartroute.js';
-
+import myListRouter from './route/myList.route.js'
 
 dotenv.config();
 
@@ -34,13 +34,13 @@ app.get("/", (req, res) => {
     res.json({
         message: `Server is running on port ${process.env.PORT}`
     });
-});  
+});
 
 app.use('/api/user',userRouter)
 app.use('/api/category' , categoryRouter)
 app.use('/api/product' , productRouter)
 app.use('/api/cart',cartRouter);
-
+app.use('/api/myList',myListRouter);
 
 
 // Connect DB and start server
