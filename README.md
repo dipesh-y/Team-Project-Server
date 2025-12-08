@@ -30,5 +30,6 @@ Backend covers **Tutorials 27-75** from the YouTube playlist:
 | Vineet | Developer |
 | Ansh | Developer |
 |Sai Kiran | Developer |
+|Shivam Bhardwaj | Developer |
 
 ---
